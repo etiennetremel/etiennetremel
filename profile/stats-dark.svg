@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Etienne&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 185, Total Commits  : 3046, Total PRs: 243, Total Issues: 60, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 185, Total Commits  : 3049, Total PRs: 243, Total Issues: 60, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.551085244751242;
+        stroke-dashoffset: 31.540549954828876;
       }
     }
   
